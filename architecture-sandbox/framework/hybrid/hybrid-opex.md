@@ -54,7 +54,7 @@ AKS clusters on Azure Stack HCI can be connected to Azure Arc for centralized ma
 
   - Use Azure Stack HCI to deploy your container-built edge workloads essential and business applications in highly available virtual machines (VMs).
   - Bring efficient application development and deployment to remote locations at the right price by leveraging switchless deployment and 2 node clusters.
-  - Get a global view of your system’s health using Azure Monitor.
+  - Get a global view of your system's health using Azure Monitor.
 
 - **Upgrade your infrastructure for remote work using VDI**
 
@@ -72,7 +72,6 @@ Click the following links for architecture details and diagrams that enable appl
 - [Run containers in a hybrid environment](../../hybrid/hybrid-containers.yml)
 - [Managing K8 clusters outside of Azure with Azure Arc](https://azure.microsoft.com/resources/videos/kubernetes-app-management-with-azure-arc)
 - [Optimize administration of SQL Server instances in on-premises and multi-cloud environments by leveraging Azure Arc](../../hybrid/azure-arc-sql-server.yml)
-- [Azure Data Studio dashboards](/azure/azure-arc/data/azure-data-studio-dashboards)
 - [microsoft/azure_arc: Azure Arc environments bootstrapping for everyone](https://github.com/microsoft/azure_arc) (in github.com)
 - [All Azure Architecture Center Hybrid and Multicloud Architectures](../../browse/index.yml?azure_categories=hybrid)
 
